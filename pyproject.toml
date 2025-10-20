@@ -48,6 +48,8 @@ pytest = "^6.0"
 black = "*"
 flake8 = "*"
 isort = "*"
+selenium = "*"
+dash = {version = "^2.0.0", extras = ["dev", "testing"]}
 
 [tool.poetry.urls]
 "Bug Reports" = "https://github.com/facultyai/dash-bootstrap-components/issues"
